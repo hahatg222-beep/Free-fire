@@ -31,8 +31,17 @@ jobs:
 
       - name: Sync Capacitor Android
         run: |
+          if [ ! -f "capacitor.config.json" ] && [ ! -f "capacitor.config.ts" ]; then
+            cat <<'EOF' > capacitor.config.json
+          {
+            "appId": "com.hahatg222.freefire",
+            "appName": "Free-fire",
+            "webDir": "dist"
+          }
+          EOF
+          fi
           if [ ! -d "android" ]; then
-            npx cap add android --web-dir dist
+            npx cap add android
           fi
           npx cap sync android
 
