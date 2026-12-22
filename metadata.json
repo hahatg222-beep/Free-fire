@@ -1,0 +1,6 @@
+{
+  "name": "Lửa Tự Do",
+  "description": "Game bắn súng sinh tồn 3D lấy cảm hứng từ đảo nhiệt đới với nhảy dù, vòng bo thu hẹp, bom keo, nhặt súng và chiến đấu tới Booyah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
